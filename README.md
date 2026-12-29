@@ -105,27 +105,27 @@ A more advanced option is to render the configuration dynamically on start with 
 ```yaml
 build:
   variants:
-    - tag: 15.1-3
+    - tag: 15.2-3
       containerfile: Containerfile
       aliases: ["latest"]
       default: true
       args:
         PROMETHEUSVER: "3"
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-2
+    - tag: 15.2-2
       containerfile: Containerfile
       args:
         PROMETHEUSVER: "2"
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-1
+    - tag: 15.2-1
       containerfile: Containerfile
       args:
         PROMETHEUSVER: "1"
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
 ```
